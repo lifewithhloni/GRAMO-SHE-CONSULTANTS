@@ -120,7 +120,7 @@ p { margin: 0 0 1em; }
 .hero {
   position: relative; min-height: clamp(640px, 100vh, 980px); min-height: clamp(640px, 100svh, 980px); color: var(--white);
   display: flex; flex-direction: column; justify-content: center; overflow: hidden;
-  padding: calc(var(--header-h) + 40px) 0 0;
+  padding: calc(var(--header-h) + 40px) 0 60px;
 }
 .hero-bg { position: absolute; inset: 0; background-size: cover; background-position: center 60%; transform: scale(1.06); animation: heroZoom 18s ease-out forwards; }
 @keyframes heroZoom { to { transform: scale(1); } }
@@ -135,15 +135,6 @@ p { margin: 0 0 1em; }
 .hero h1 { color: var(--white); font-size: clamp(2.6rem, 7vw, 5.4rem); letter-spacing: .01em; margin-bottom: 24px; }
 .hero-tagline { font-size: clamp(1.05rem, 1.6vw, 1.3rem); max-width: 560px; color: rgba(255,255,255,.88); font-style: italic; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34px; }
-
-.hero-stats {
-  position: relative; z-index: 2; margin-top: 70px; margin-bottom: 40px;
-  display: grid; grid-template-columns: repeat(4, 1fr);
-  border-top: 1px solid rgba(255,255,255,.2);
-}
-.stat { padding: 26px 20px 6px 0; }
-.stat strong { display: block; font-size: clamp(1.6rem, 3vw, 2.3rem); font-weight: 800; color: var(--gold-light); line-height: 1.1; }
-.stat span { font-size: .82rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.75); }
 
 /* ================= About ================= */
 .about-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 64px; align-items: start; position: relative; }
@@ -376,8 +367,6 @@ p { margin: 0 0 1em; }
   .pill-bar::before { inset: 0 16px; }
   .pill-bar span { height: 16px; }
   .pill-bar span:last-child { right: 22px; }
-  .hero-stats { grid-template-columns: 1fr 1fr; margin-top: 44px; }
-  .stat { padding: 18px 10px 4px 0; }
   .about-text p:not(.lead):not(.eyebrow) { text-align: left; }
   .service-groups, .bodies { grid-template-columns: 1fr; }
   .team-panel { padding: 40px 26px; border-radius: 30px 30px 120px 30px; }
