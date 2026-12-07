@@ -157,6 +157,9 @@ p { margin: 0 0 1em; }
 }
 .legislation li strong { color: var(--text); font-weight: 400; }
 .legislation li span { color: var(--text); white-space: nowrap; }
+.legislation li.li-inline { display: block; }
+.legislation li.li-inline span { white-space: normal; }
+.legislation li.li-inline span::before { content: " "; }
 
 /* ================= Directorship ================= */
 .directorship { background: var(--grey-soft); }
