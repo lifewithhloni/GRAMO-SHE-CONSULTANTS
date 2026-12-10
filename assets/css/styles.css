@@ -211,6 +211,14 @@ p { margin: 0 0 1em; }
 /* ================= Services ================= */
 .services-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; margin-bottom: 64px; }
 .round-img--wide { aspect-ratio: 16 / 11; border-radius: 34px; }
+.gtick { display: inline-block; position: relative; width: 20px; height: 20px; margin-left: 8px; vertical-align: -4px; border-radius: 6px; background: var(--gold); }
+.gtick::after { content: ""; position: absolute; left: 6px; top: 5px; width: 8px; height: 5px; border: solid #fff; border-width: 0 0 2px 2px; transform: rotate(-45deg); }
+.nowrap { white-space: nowrap; }
+.need-lead { font-weight: 700; color: var(--charcoal); font-size: 1.15rem; margin: 0 0 10px; }
+.need-list { list-style: none; padding: 0; margin: 0 0 22px; }
+.need-list li { position: relative; padding: 11px 0 11px 22px; border-bottom: 1px solid var(--grey); white-space: pre-wrap; }
+.need-list li::before { content: ""; position: absolute; left: 0; top: 21px; width: 8px; height: 8px; border-radius: 50%; background: var(--gold); }
+.need-call { font-weight: 500; color: var(--charcoal); margin: 0; }
 .service-groups { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
 .service-group {
   background: var(--white); border: 1px solid var(--grey); border-radius: var(--radius); padding: 38px 32px;
