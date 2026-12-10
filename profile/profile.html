@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>GRAMO SHE Consultants – Company Profile</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=block" rel="stylesheet">
+<style>
+  @page { size: 1190.25pt 842.25pt; margin: 0; }
+  :root {
+    --navy: #2b3d4f; --navy-deep: #1f2d3b; --charcoal: #34353a; --gold: #b08a57; --gold-light: #c9a877;
+    --slate: #6b7a88; --grey: #e8e8e8; --grey-soft: #f4f4f3; --text: #3d3e43;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #fff; }
+  body { font-family: "Poppins", sans-serif; color: var(--text); font-size: 16px; line-height: 1.6;
+         -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { position: relative; width: 1587px; height: 1123px; overflow: hidden; page-break-after: always; break-after: page; background: #fff; }
+  .page:last-child { page-break-after: auto; break-after: auto; }
+  img { display: block; }
+  h1, h2, h3, h4 { color: var(--charcoal); font-weight: 800; line-height: 1.1; text-transform: uppercase; letter-spacing: -.005em; }
+  h2 { font-size: 46px; margin-bottom: 22px; }
+  h3 { font-size: 17px; font-weight: 700; text-transform: none; margin-bottom: 8px; }
+  h4 { font-size: 16px; font-weight: 700; text-transform: none; }
+  p { margin-bottom: 12px; }
+  .gold { color: var(--gold); }
+  .justify { text-align: justify; }
+
+  /* Template motif: grey bar with two gold pills */
+  .pill-bar { position: absolute; top: 40px; left: 40px; right: 40px; height: 32px; border-radius: 20px; background: var(--grey); }
+  .pill-bar::before, .pill-bar::after { content: ""; position: absolute; top: 0; height: 32px; width: 102px; border-radius: 20px; background: var(--gold); }
+  .pill-bar::before { left: 478px; }
+  .pill-bar::after { right: 8px; }
+
+  .round { border-radius: 40px; overflow: hidden; }
+  .round img { width: 100%; height: 100%; object-fit: cover; }
+
+  /* ---------- Page 1: cover spread ---------- */
+  .cover { background: url('../assets/img/hero.jpg') center 55% / cover no-repeat; }
+  .cover .left { position: absolute; inset: 0 auto 0 0; width: 50%; background: linear-gradient(180deg, rgba(31,45,59,.35), rgba(31,45,59,.55)); color: #fff; text-align: center; }
+  .cover .left .logo { width: 180px; margin: 70px auto 22px; }
+  .cover .left .name { font-weight: 700; font-size: 23px; line-height: 1.45; letter-spacing: .02em; color: #fff; }
+  .cover .left .qr { width: 78px; margin: 64px auto 0; }
+  .cover .left .contact-title { margin-top: 56px; font-size: 34px; font-weight: 800; color: #fff; text-transform: uppercase; }
+  .cover .left .contact { font-size: 15px; line-height: 1.6; margin-top: 18px; }
+  .cover .left .contact p { margin-bottom: 9px; }
+  .cover .left .contact .addr { font-size: 13.5px; margin-top: 18px; }
+  .cover .right { position: absolute; inset: 0 0 0 50%; }
+  .cover .right .wash { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(255,255,255,.82) 0%, rgba(255,255,255,.55) 26%, rgba(255,255,255,0) 46%), linear-gradient(0deg, rgba(31,45,59,.55) 0%, rgba(31,45,59,0) 40%); }
+  .cover .right .mark { position: absolute; right: -40px; top: 330px; width: 560px; opacity: .28; }
+  .cover .right .title { position: absolute; top: 50px; left: 70px; width: 470px; text-align: center; font-size: 52px; font-weight: 700; line-height: 1.22; color: var(--charcoal); }
+  .cover .right .logo-c { position: absolute; top: 70px; right: 64px; width: 112px; }
+  .cover .right .tagline { position: absolute; top: 296px; left: 70px; width: 470px; text-align: center; color: var(--charcoal); font-size: 16px; font-weight: 500; }
+  .cover .right .cp { position: absolute; right: 70px; bottom: 120px; text-align: center; font-size: 54px; font-weight: 800; line-height: 1.12; }
+  .cover .right .cp span { display: block; }
+  .cover .right .cp .c { color: var(--gold); }
+  .cover .right .cp .p { color: #fff; }
+
+  /* ---------- Page 2: welcome & contents ---------- */
+  .welcome .watermark { position: absolute; left: 380px; top: 250px; width: 620px; opacity: .07; filter: grayscale(1); }
+  .welcome .intro { position: absolute; left: 48px; top: 175px; }
+  .welcome .intro .w { font-size: 34px; font-weight: 300; color: var(--charcoal); text-transform: uppercase; line-height: 1.15; }
+  .welcome .intro .big { font-size: 50px; font-weight: 800; color: var(--charcoal); text-transform: uppercase; line-height: 1.1; }
+  .welcome .toc { position: absolute; left: 900px; top: 121px; width: 590px; height: 885px; background: var(--navy); padding: 150px 76px 0 76px; }
+  .welcome .toc h2 { color: var(--gold); font-size: 54px; margin-bottom: 50px; }
+  .welcome .toc li { list-style: none; display: flex; align-items: center; gap: 30px; margin-bottom: 14px; }
+  .welcome .toc li span { flex: 1; background: var(--slate); color: #fff; border-radius: 6px; padding: 9px 14px; font-size: 18px; line-height: 1.2; }
+  .welcome .toc li i { width: 33px; height: 33px; border-radius: 7px; background: var(--gold); flex: none; }
+  .welcome .foot { position: absolute; left: 48px; bottom: 75px; display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 25px; color: var(--charcoal); }
+  .welcome .foot img { width: 56px; }
+
+  /* ---------- Page 3: overview & directorship ---------- */
+  .p3 .col-l { position: absolute; left: 48px; top: 140px; width: 760px; }
+  .p3 .col-r { position: absolute; left: 870px; top: 140px; width: 670px; }
+  .p3 .watermark { position: absolute; left: 150px; bottom: -150px; width: 480px; opacity: .06; filter: grayscale(1); }
+  .p3 .row { display: grid; grid-template-columns: 330px 1fr; gap: 34px; margin-top: 22px; align-items: start; }
+  .mission { position: relative; background: var(--navy); color: rgba(255,255,255,.9); padding: 34px 28px 30px; border-radius: 28px 28px 28px 90px; }
+  .mission::after { content: ""; position: absolute; top: -18px; right: 26px; width: 44px; height: 44px; border-radius: 50%; background: var(--gold); }
+  .mission h3 { color: var(--gold-light); text-transform: uppercase; letter-spacing: .04em; font-weight: 800; }
+  .mission p { margin: 0; }
+  .legis h4 { text-transform: uppercase; letter-spacing: .08em; font-size: 13px; color: var(--slate); font-weight: 700; margin-bottom: 4px; }
+  .legis li { list-style: none; display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--grey); }
+  .legis li span { white-space: nowrap; }
+  .legis li.inline { display: block; }
+  .p3 .dir-grid { display: grid; grid-template-columns: 1fr 250px; gap: 34px; }
+  .p3 .dir-img { height: 640px; border-radius: 60px; }
+  .tick { margin: 4px 0 18px; }
+  .tick li { list-style: none; position: relative; padding-left: 30px; margin-bottom: 7px; }
+  .tick li::before { content: ""; position: absolute; left: 0; top: 3px; width: 19px; height: 19px; border-radius: 6px; background: var(--gold); }
+  .tick li::after { content: ""; position: absolute; left: 6px; top: 8px; width: 7px; height: 4px; border: solid #fff; border-width: 0 0 2px 2px; transform: rotate(-45deg); }
+  .offices { display: flex; flex-direction: column; gap: 12px; }
+  .office { display: flex; gap: 14px; align-items: center; background: var(--grey-soft); padding: 10px 20px; border-radius: 999px; }
+  .office i { width: 13px; height: 13px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 5px rgba(176,138,87,.2); flex: none; }
+  .office strong { display: block; color: var(--charcoal); line-height: 1.2; }
+  .office small { font-size: 13.5px; }
+
+  /* ---------- Page 4: organisational structure ---------- */
+  .p4 .band { position: absolute; left: 0; right: 0; bottom: 0; height: 400px; background: url('../assets/img/rail-closeup.jpg') center 60% / cover; }
+  .p4 .sheet { position: absolute; left: 0; right: 0; top: 0; height: 840px; background: #fff; border-radius: 0 0 50% 50% / 0 0 110px 110px; }
+  .p4 .text { position: absolute; left: 48px; top: 120px; width: 790px; }
+  .p4 .bio h3 { font-size: 19px; margin-bottom: 2px; }
+  .p4 .role { color: var(--gold); font-weight: 600; margin-bottom: 8px; }
+  .p4 .bio { margin-bottom: 14px; }
+  .p4 .bio p:not(.role) { margin-bottom: 8px; }
+  .p4 .photos { position: absolute; left: 860px; top: 150px; display: flex; gap: 60px; }
+  .p4 .photo { width: 310px; text-align: center; }
+  .p4 .photo .round { height: 390px; border-radius: 32px; }
+  .p4 .photo strong { display: block; margin-top: 26px; font-size: 22px; font-weight: 700; color: var(--charcoal); }
+  .p4 .dot { position: absolute; left: 580px; top: 505px; width: 66px; height: 66px; border-radius: 50%; background: var(--gold); }
+
+  /* ---------- Page 5: services ---------- */
+  .p5 .arc { position: absolute; left: 570px; top: 200px; width: 330px; height: 660px; border-radius: 330px 0 0 330px; border: 110px solid var(--grey-soft); border-right: 0; }
+  .p5 .col-l { position: absolute; left: 60px; top: 160px; width: 700px; }
+  .p5 .col-r { position: absolute; left: 860px; top: 170px; width: 690px; }
+  .p5 .img { height: 450px; border-radius: 34px; margin-bottom: 30px; }
+  .sg { margin-bottom: 18px; }
+  .sg h3 { display: flex; align-items: center; gap: 12px; }
+  .sg h3 i { width: 34px; height: 34px; border-radius: 10px; background: rgba(176,138,87,.16); display: grid; place-items: center; flex: none; }
+  .sg h3 svg { width: 18px; height: 18px; fill: none; stroke: var(--gold); stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+  .sg li { list-style: none; position: relative; padding: 4px 0 4px 20px; }
+  .sg li::before { content: ""; position: absolute; left: 2px; top: 13px; width: 7px; height: 7px; border-radius: 50%; background: var(--gold); }
+  .p5 .motto { position: absolute; left: 40px; bottom: 50px; width: 690px; height: 190px; background: var(--slate); color: #fff; border-radius: 0 95px 95px 0; display: flex; align-items: center; padding: 0 60px; }
+  .p5 .motto p { margin: 0; font-size: 19px; }
+  .p5 .motto i { position: absolute; right: 40px; top: -32px; width: 72px; height: 72px; border-radius: 50%; background: var(--gold); }
+
+  .p5 .need { margin-top: 10px; }
+  .p5 .need li, .p5 .need p { white-space: pre-wrap; }
+  .p5 .need .lead { font-size: 24px; font-weight: 700; color: var(--charcoal); margin-bottom: 18px; }
+  .p5 .need li { list-style: none; position: relative; padding: 10px 0 10px 24px; font-size: 20px; border-bottom: 1px solid var(--grey); }
+  .p5 .need li::before { content: ""; position: absolute; left: 2px; top: 23px; width: 9px; height: 9px; border-radius: 50%; background: var(--gold); }
+  .p5 .need .call { margin-top: 34px; font-size: 20px; font-weight: 500; color: var(--charcoal); }
+  .p5 .col-r .img { height: 560px; }
+
+  .gtick { display: inline-block; position: relative; width: 22px; height: 22px; margin-left: 8px; vertical-align: -4px; border-radius: 6px; background: var(--gold); }
+  .gtick::after { content: ""; position: absolute; left: 7px; top: 6px; width: 8px; height: 5px; border: solid #fff; border-width: 0 0 2px 2px; transform: rotate(-45deg); }
+  .nowrap { white-space: nowrap; }
+
+  /* ---------- Page 6: additional members ---------- */
+  .p6 .panel { position: absolute; left: 40px; top: 125px; width: 760px; height: 640px; background: var(--navy); color: rgba(255,255,255,.88); border-radius: 60px 290px 290px 60px; padding: 52px 140px 0 62px; }
+  .p6 .panel h2 { color: #fff; font-size: 40px; margin-bottom: 16px; }
+  .p6 .panel strong { color: #fff; }
+  .p6 .panel h4 { color: var(--gold-light); margin-top: 14px; }
+  .p6 .panel .roles p { margin-bottom: 0; }
+  .p6 .tracks { position: absolute; left: 30px; bottom: 40px; width: 740px; height: 200px; border-radius: 100px; }
+  .p6 .wagon { position: absolute; left: 845px; top: 175px; width: 700px; height: 435px; border-radius: 32px; }
+  .p6 .quote { position: absolute; left: 870px; top: 655px; width: 650px; text-align: center; }
+  .p6 .quote .mark { font-size: 150px; font-weight: 800; color: var(--gold); line-height: .7; height: 80px; }
+  .p6 .quote p { font-size: 22px; font-weight: 500; color: var(--charcoal); line-height: 1.6; margin-top: 10px; }
+
+  /* ---------- Page 7: registration, principles, strategic goal, pricing ---------- */
+  .p7 .arc { position: absolute; right: -210px; bottom: -330px; width: 760px; height: 760px; border-radius: 50%; border: 120px solid var(--grey-soft); }
+  .p7 .col-l { position: absolute; left: 60px; top: 108px; width: 700px; }
+  .p7 .col-r { position: absolute; left: 820px; top: 108px; width: 720px; }
+  .p7 h2 { font-size: 42px; margin-bottom: 14px; }
+  .bodies { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 4px 0 30px; }
+  .bodies li { list-style: none; display: flex; gap: 14px; align-items: center; background: var(--grey-soft); border-left: 4px solid var(--gold); border-radius: 10px; padding: 10px 14px; }
+  .bodies abbr { font-weight: 800; color: var(--navy); text-decoration: none; min-width: 78px; }
+  .bodies span { font-size: 14px; line-height: 1.4; }
+  .p7 .princ { display: grid; grid-template-columns: 1fr 210px; gap: 20px; align-items: center; }
+  .rings { position: relative; height: 230px; }
+  .ring { position: absolute; border-radius: 50%; width: 180px; height: 200px; border: 46px solid; }
+  .ring.g { border-color: var(--gold); left: 0; top: 0; z-index: 1; }
+  .ring.s { border-color: var(--grey); left: 18px; top: 24px; }
+  .p7 h3.sub { font-size: 15px; margin-bottom: 4px; }
+  .vision { list-style: none; counter-reset: v; margin-bottom: 26px; }
+  .vision li { counter-increment: v; position: relative; padding: 7px 0 7px 46px; border-bottom: 1px solid var(--grey); }
+  .vision li::before { content: counter(v, decimal-leading-zero); position: absolute; left: 0; top: 6px; font-weight: 800; font-size: 17px; color: var(--gold); }
+</style>
+</head>
+<body>
+
+<!-- ======================= PAGE 1 · COVER ======================= -->
+<section class="page cover">
+  <div class="left">
+    <img class="logo" src="../assets/img/logo-white.png" alt="">
+    <div class="name">GRAMO<br>SHE<br>CONSULTANTS</div>
+    <img class="qr" src="qr-white.png" alt="">
+    <div class="contact-title">Contact <span class="gold">Us</span></div>
+    <div class="contact">
+      <p>Directors: Mrs MA Makwela, Mr KF Makwela</p>
+      <p>Phone: 083 454 5674</p>
+      <p>Email: granny@gramo.co.za</p>
+      <p>grannymakwela@yahoo.com</p>
+      <div class="addr">
+        <p>Limpopo: 10 Vega Drive, Sterpark, Polokwane<br>P.O. Box 3516, Polokwane, 0700</p>
+        <p>Gauteng: 57 Country Village Cres, Country View Estate, Mooikloof, Pretoria</p>
+      </div>
+    </div>
+  </div>
+  <div class="right">
+    <div class="wash"></div>
+    <img class="mark" src="../assets/img/logo-white.png" alt="">
+    <div class="title">GRAMO<br>SHE<br>CONSULTANTS</div>
+    <img class="logo-c" src="../assets/img/logo.png" alt="">
+    <p class="tagline">Minimise risks, improve safe railway operations, maximise overall business productions.</p>
+    <div class="cp"><span class="c">COMPANY</span><span class="p">PROFILE</span></div>
+  </div>
+</section>
+
+<!-- ======================= PAGE 2 · WELCOME / CONTENT ======================= -->
+<section class="page welcome">
+  <div class="pill-bar"></div>
+  <img class="watermark" src="../assets/img/logo.png" alt="">
+  <div class="intro">
+    <div class="w">Welcome to</div>
+    <div class="big">GRAMO SHE<br>Consultants<br>Business<br><span class="gold">Profile.</span></div>
+  </div>
+  <div class="toc">
+    <h2>Content</h2>
+    <ul>
+      <li><span>Overview</span><i></i></li>
+      <li><span>Directorship</span><i></i></li>
+      <li><span>Organisational Structure</span><i></i></li>
+      <li><span>Our Services</span><i></i></li>
+      <li><span>Additional Members</span><i></i></li>
+      <li><span>Professional Registration</span><i></i></li>
+      <li><span>GRAMO SHE Consultants Principles</span><i></i></li>
+      <li><span>Mission &amp; Vision</span><i></i></li>
+      <li><span>Framework Pricing</span><i></i></li>
+      <li><span>Contact Us</span><i></i></li>
+    </ul>
+  </div>
+  <div class="foot"><img src="../assets/img/logo.png" alt="">GRAMO SHE CONSULTANTS</div>
+</section>
+
+<!-- ======================= PAGE 3 · OVERVIEW / DIRECTORSHIP ======================= -->
+<section class="page p3">
+  <div class="pill-bar"></div>
+  <img class="watermark" src="../assets/img/logo.png" alt="">
+  <div class="col-l">
+    <h2>Overview</h2>
+    <p class="justify">GRAMO SHE Consultants is a consultancy that aims to promote Safe Railway Operations, General Health, Safety, and Environmental Management in Organizations throughout South Africa and across the Southern African Development Communities (SADC) borders. This is attained through effective management of potential risks that may have negative impact on the health and safety of persons, general operations and productivity of the organizations.</p>
+    <p class="justify">We provide high quality and cost-effective integrated SHE management to various industries, including the railways, the mining sector and private organisations.</p>
+    <p class="justify">We take pride in assisting clients with effective management of integrated SHE Systems, Railway Safety Management Systems and compliance to the applicable legal frameworks.</p>
+    <div class="row">
+      <div class="mission">
+        <h3>Our mission</h3>
+        <p>Promote Safe Railway Operations, Integrated SHE Management in Southern Africa and beyond, through advanced practical, innovative and sustainable solutions.</p>
+      </div>
+      <div class="legis">
+        <h4>Compliance frameworks we work to</h4>
+        <ul>
+          <li class="inline">Railway Safety Regulatory Framework &amp; other relevant legislation</li>
+          <li>Occupational Health and Safety Act<span>No. 85 of 1993</span></li>
+          <li>Mine Health and Safety Act<span>No. 29 of 1996</span></li>
+          <li>National Environmental Management Act<span>No. 107 of 1998</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="col-r">
+    <h2>Directorship</h2>
+    <div class="dir-grid">
+      <div>
+        <p>GRAMO SHE Consultants is a <strong>100% Black Economic Empowerment (BEE)</strong> entity, originally founded by two Black women from the Limpopo Province. Our directors and professionals are experts in their respective fields with relevant practical experience of more than 30 years and 5 years respectively, in:</p>
+        <ul class="tick">
+          <li>Integrated Risk Management</li>
+          <li>Railway Safety Management</li>
+          <li>Occupational Safety, Health &amp; Environmental Management</li>
+          <li>Engineering Railway Management Solutions</li>
+        </ul>
+        <div class="offices">
+          <div class="office"><i></i><div><strong>Limpopo</strong><small>Polokwane · Sterpark</small></div></div>
+          <div class="office"><i></i><div><strong>Gauteng</strong><small>Mooikloof, Pretoria</small></div></div>
+        </div>
+      </div>
+      <div class="round dir-img"><img src="../assets/img/tracks-yellow.jpg" alt=""></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= PAGE 4 · ORGANISATIONAL STRUCTURE ======================= -->
+<section class="page p4">
+  <div class="band"></div>
+  <div class="sheet"></div>
+  <div class="pill-bar"></div>
+  <div class="text">
+    <h2>Organisational<br>Structure</h2>
+    <div class="bio">
+      <h3>Mrs MA Makwela</h3>
+      <p class="role">Director · Railway Safety &amp; Integrated Risk</p>
+      <p>Having worked across key state entities, Mrs Makwela brings extensive experience in Railway Safety Management, the development and implementation of regulatory tools, Risk Assessments and Railway Permit Management.</p>
+      <p>She has a proven track record in designing and implementing robust risk frameworks, ensuring regulatory compliance, and enhancing organisational resilience within high-risk, safety-critical industries. Her core strengths include risk identification, assessment and mitigation, complemented by strong stakeholder engagement skills that facilitate informed executive-level decision-making.</p>
+    </div>
+    <div class="bio">
+      <h3>Mr KF Makwela</h3>
+      <p class="role">Director · Civil Engineering &amp; Environmental</p>
+      <p>Mr Makwela is a qualified civil engineer with over four years of practical experience in the environmental sector, specialising in waste management consulting.</p>
+      <p>He holds several industry-relevant certifications from the Institute of Waste Management of Southern Africa (IWMSA) and the civil engineering sector (Modena). His technical expertise and hands-on experience position him as a competent professional in both civil engineering and environmental management.</p>
+    </div>
+  </div>
+  <div class="photos">
+    <div class="photo"><div class="round"><img src="../assets/img/director-ma.jpg" alt="" style="object-position:center 20%"></div><strong>Mrs MA Makwela</strong></div>
+    <div class="photo"><div class="round"><img src="../assets/img/director-kf.jpg" alt="" style="object-position:center 20%"></div><strong>Mr KF Makwela</strong></div>
+  </div>
+</section>
+
+<!-- ======================= PAGE 5 · OUR SERVICES ======================= -->
+<section class="page p5">
+  <div class="pill-bar"></div>
+  <div class="arc"></div>
+  <div class="col-l">
+    <h2>Our <span class="gold">Services</span></h2>
+    <div class="need">
+      <p class="lead">Need assistance with:</p>
+      <ul>
+        <li>Railway Safety Permits application<span class="gtick" aria-hidden="true"></span></li>
+        <li>Management and Compliance to Railway Safety<span class="gtick" aria-hidden="true"></span></li>
+        <li>Railway Safety audits, inspections risk assessment and/or occurrence investigation<span class="gtick" aria-hidden="true"></span></li>
+        <li>Railway Safety Training  on Regulatory Tools and Relevant Legislations<span class="gtick" aria-hidden="true"></span></li>
+      </ul>
+      <p class="call">Please do not hesitate to contact GRAMO SHE Consultants on <span class="nowrap">083 4545674</span> Granny Makwela</p>
+    </div>
+  </div>
+  <div class="col-r">
+    <div class="round img"><img src="../assets/img/aerial-trains.jpg" alt=""></div>
+  </div>
+  <div class="motto"><i></i><p>Prepare and prevent, don’t repair and repent.</p></div>
+</section>
+
+<!-- ======================= PAGE 6 · ADDITIONAL MEMBERS ======================= -->
+<section class="page p6">
+  <div class="pill-bar"></div>
+  <div class="panel">
+    <h2>Additional Members</h2>
+    <p>In addition to the Directors, GRAMO SHE Consultants has a team of <strong>Project Managers</strong> and <strong>Supervisors</strong> who are highly qualified and experienced to support the mission and vision of GRAMO — the provision and enhancement of integrated SHE Management Systems, Railway Safety Management Systems and Railway Engineering solutions.</p>
+    <div class="roles">
+      <h4>Project Managers</h4>
+      <p>Responsible for the strategic direction and planning of the organisation — setting up strategies, monitoring and managing progress activities, including the implementation plans of specific projects.</p>
+      <h4>Key Consultants</h4>
+      <p>Highly qualified and well-experienced, responsible for consultations and serving on Safety Committee structures of clients when co-opted to do so.</p>
+    </div>
+  </div>
+  <div class="round tracks"><img src="../assets/img/tracks-wide.jpg" alt=""></div>
+  <div class="round wagon"><img src="../assets/img/wagon.jpg" alt=""></div>
+  <div class="quote">
+    <div class="mark">”</div>
+    <p>Minimise risks, maximise safe railway operations, maximise overall business productions.</p>
+  </div>
+</section>
+
+<!-- ======================= PAGE 7 · REGISTRATION / PRINCIPLES / STRATEGIC GOAL / PRICING ======================= -->
+<section class="page p7">
+  <div class="pill-bar"></div>
+  <div class="arc"></div>
+  <div class="col-l">
+    <h2>Professional<br>Registration</h2>
+    <p>Our Directors, Project Management Team and Consultants are registered with various professional bodies, including:</p>
+    <ul class="bodies">
+      <li><abbr>IWMSA</abbr><span>Institute of Waste Management of Southern Africa</span></li>
+      <li><abbr>SAIOSH</abbr><span>South African Institute of Occupational Safety &amp; Health</span></li>
+      <li><abbr>SAIOH</abbr><span>Southern African Institute for Occupational Hygiene</span></li>
+      <li><abbr>IRMSA</abbr><span>Institute of Risk Management South Africa</span></li>
+      <li><abbr>SACPCMP</abbr><span>SA Council for the Project &amp; Construction Management Professions</span></li>
+      <li><abbr>ECSA</abbr><span>Engineering Council of South Africa</span></li>
+    </ul>
+    <h2>GRAMO SHE<br>Consultants<br>Principles</h2>
+    <div class="princ">
+      <p>Effective Integrated SHE management, Railway Safety Management and provision of engineering solutions for effective compliance to applicable legislative requirements has been the guiding principle for GRAMO SHE Consultants since its establishment in 2005.</p>
+      <div class="rings"><span class="ring g"></span><span class="ring s"></span></div>
+    </div>
+  </div>
+  <div class="col-r">
+    <h2>GRAMO SHE Consultants’<br>Mission &amp; Vision</h2>
+    <ol class="vision">
+      <li>To promote management of facilities in compliance with various legislative requirements.</li>
+      <li>To promote the practice of environmental health, safety and occupational hygiene, through the highest moral standards and quality of service to government departments, industries, private sectors and the mining sector, as well as the community at large.</li>
+      <li>To provide professional and impartial workplace services to clients in industry, mining and the community, using legislative requirements as a minimum guideline.</li>
+      <li>To promote safety, environmental health and occupational hygiene.</li>
+      <li>To ensure the confidentiality of workers’ and client information.</li>
+      <li>To maintain the competency necessary to provide a comprehensive professional service.</li>
+    </ol>
+    <h2>Framework Pricing</h2>
+    <p>Contact us today for a <strong class="gold">free quotation</strong> and find out how GRAMO SHE Consultants can manage your Safety, Health, Environment and Occupational Hygiene programmes to ensure a safe and healthy environment and a productive workforce.</p>
+  </div>
+</section>
+
+<script>
+  // Mark any block whose content spills past the bottom of its page (checked before export).
+  document.fonts.ready.then(function () {
+    var bad = [];
+    document.querySelectorAll('.page').forEach(function (pg, i) {
+      var pb = pg.getBoundingClientRect().bottom;
+      pg.querySelectorAll('.col-l, .col-r, .text, .panel > *, .intro, .toc, .left .contact').forEach(function (el) {
+        if (el.getBoundingClientRect().bottom > pb - 20) bad.push('p' + (i + 1) + ':' + el.className);
+      });
+      var panel = pg.querySelector('.panel');
+      if (panel && panel.scrollHeight > panel.clientHeight + 1) bad.push('p' + (i + 1) + ':panel-overflow');
+    });
+    document.body.setAttribute('data-fonts', document.fonts.check('16px Poppins') ? 'poppins' : 'fallback');
+    document.body.setAttribute('data-overflow', bad.join(',') || 'none');
+  });
+</script>
+</body>
+</html>
